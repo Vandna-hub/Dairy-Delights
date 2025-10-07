@@ -1,0 +1,47 @@
+.order-page {
+  padding: 30px;
+  min-height: 100vh;
+  background-color: #f5f5f5; /* Page background */
+  font-family: Arial, sans-serif;
+}
+
+.order-header {
+  text-align: center;
+  color: #1e3a8a; /* Header color according to your theme */
+  margin-bottom: 30px;
+}
+
+.order-card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 15px;
+  background-color: #ffffff;
+  transition:transform 0.2s, border-color 0.2s;
+}
+
+.order-card:hover {
+  transform: translateY(-5px);
+}
+
+.confirmed {
+  border: 2px solid #0077b6;
+  background-color: #e6ffe6;
+}
+
+.delivery-date {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #1976d2;
+}
+.button-group{
+    color: #1976d2;
+}
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.button-group button {
+  flex: 1;
+}

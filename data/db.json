@@ -1,0 +1,315 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "category": "milk",
+      "productName": "Bottled Milk",
+      "description": "500ml bottle pack",
+      "price": "30",
+      "image": "milk.jpg",
+      "nutritionalValue": "rich in calcium. good for bones"
+    },
+    {
+      "id": "2",
+      "category": "milk",
+      "productName": "Milk Bottles",
+      "description": "3 x 500ml bottle pack",
+      "price": "110",
+      "image": "milk_bottles.jpg",
+      "nutritionalValue": "rich in calcium. good for bones"
+    },
+    {
+      "id": "3",
+      "category": "milk",
+      "productName": "Milk Tetra Pack",
+      "description": "1 litre bottle pack",
+      "price": "100",
+      "image": "milk-tetra.jpg",
+      "nutritionalValue": "rich in calcium. good for bones"
+    },
+    {
+      "id": "4",
+      "category": "butter",
+      "productName": "Salted Butter",
+      "description": "100gm packet",
+      "price": "50",
+      "image": "butter.jpg",
+      "nutritionalValue": "rich in sodium and calcium. good for joints"
+    },
+    {
+      "id": "5",
+      "category": "buttermilk",
+      "productName": "Plain Buttermilk",
+      "description": "500ml pack",
+      "price": "20",
+      "image": "buttermilk.jpg",
+      "nutritionalValue": "rich in calcium. low calories. improves metabolism"
+    },
+    {
+      "id": "6",
+      "category": "cheese",
+      "productName": "Cheese Cubes",
+      "description": "pack of 6 cubes",
+      "price": "80",
+      "image": "cheese_cubes.jpg",
+      "nutritionalValue": "rich in protien, high calorific, energy booster"
+    },
+    {
+      "id": "7",
+      "category": "cheese",
+      "productName": "Cheese Slice",
+      "description": "pack of 5 slices",
+      "price": "60",
+      "image": "cheese_sliced.jpg",
+      "nutritionalValue": "rich in protien, high calorific, energy booster"
+    },
+    {
+      "id": "8",
+      "category": "cheese",
+      "productName": "Cheese Spread",
+      "description": "200gm pack",
+      "price": "500",
+      "image": "cheese_spread.jpg",
+      "nutritionalValue": "rich in protien, high calorific, energy booster"
+    },
+    {
+      "id": "9",
+      "category": "milk",
+      "productName": "Cow Milk",
+      "description": "500ml bottle pack",
+      "price": "32",
+      "image": "cow_milk.jpg",
+      "nutritionalValue": "rich in calcium. good for bones, lowers bad cholesterol"
+    },
+    {
+      "id": "10",
+      "category": "milk",
+      "productName": "Cow Milk Tetra Pack",
+      "description": "1 litre tetra pack",
+      "price": "60",
+      "image": "cow_milk_tetra_pack.jpg",
+      "nutritionalValue": "rich in calcium. good for bones, lowers bad cholesterol"
+    },
+    {
+      "id": "11",
+      "category": "curd",
+      "productName": "Plain Curd",
+      "description": "500gm pack",
+      "price": "25",
+      "image": "curd.jpg",
+      "nutritionalValue": "rich in calcium. good for bones. improves metabolism"
+    },
+    {
+      "id": "12",
+      "category": "cream",
+      "productName": "Fresh Cream",
+      "description": "500gm pack",
+      "price": "200",
+      "image": "fresh_cream.jpg",
+      "nutritionalValue": "rich in protein and calcium. good for bones"
+    },
+    {
+      "id": "13",
+      "category": "yogurt",
+      "productName": "Fruit Yogurt",
+      "description": "500gm pack",
+      "price": "60",
+      "image": "fruit_yogurt.jpg",
+      "nutritionalValue": "high fibre, high protein, rich in calcium"
+    },
+    {
+      "id": "14",
+      "category": "ghee",
+      "productName": "Cow Ghee",
+      "description": "250gm pack",
+      "price": "100",
+      "image": "ghee.jpg",
+      "nutritionalValue": "rich in calcium, protein."
+    },
+    {
+      "id": "15",
+      "category": "yogurt",
+      "productName": "Healthy Yogurt",
+      "description": "200gm pack",
+      "price": "500",
+      "image": "healthy_yogurt.jpg",
+      "nutritionalValue": "rich in calcium"
+    },
+    {
+      "id": "16",
+      "category": "butter",
+      "productName": "White Butter",
+      "description": "200gm pack",
+      "price": "100",
+      "image": "home_made_white_butter_.jpg",
+      "nutritionalValue": "rich in calcium. good for bones, lowers bad cholesterol"
+    },
+    {
+      "id": "17",
+      "category": "paneer",
+      "productName": "Paneer - Cottage Cheese",
+      "description": "200gm pack",
+      "price": "100",
+      "image": "paneer.jpg",
+      "nutritionalValue": "rich in protein, calcium. increases good cholesterol"
+    },
+    {
+      "id": "18",
+      "category": "butter",
+      "productName": "Peanut Butter",
+      "description": "250gm pack",
+      "price": "200",
+      "image": "peanut_butter.jpg",
+      "nutritionalValue": "rich in protein, good for hair and eyes"
+    },
+    {
+      "id": "19",
+      "category": "yogurt",
+      "productName": "Plain Yogurt - Sweet",
+      "description": "150gm pack",
+      "price": "30",
+      "image": "plain_yogurt.jpg",
+      "nutritionalValue": "rich in calcium, fiber and proteins"
+    }
+  ],
+  "orders": [
+    {
+      "id": "07d6",
+      "firstName": "james",
+      "lastName": "birla",
+      "email": "abc@gmail.com",
+      "contact": "8862771383",
+      "address": "A-1704, Ekta Bhumi Garden 3 Off Dattapada Road,",
+      "city": "sanawad",
+      "state": "MP",
+      "postalCode": "451111",
+      "quantity": "2",
+      "productName": "Milk Bottles",
+      "deliveryDate": "2025-09-24T10:24:23.341Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "568a",
+      "firstName": "vandna",
+      "lastName": "birla",
+      "email": "abc@gmail.com",
+      "contact": "8862771383",
+      "address": "A-1704, Ekta Bhumi Garden 3 Off Dattapada Road,",
+      "city": "sanawad",
+      "state": "MP",
+      "postalCode": "451111",
+      "quantity": 1,
+      "productName": "Milk Bottles",
+      "deliveryDate": "2025-09-25T12:27:14.327Z",
+      "status": "confirmed"
+    },
+    {
+      "id": "2764",
+      "firstName": "Pushpa",
+      "lastName": "rani",
+      "email": "pushpa@gmail.com",
+      "contact": "1122334455",
+      "address": "Gajanand Temple,Banglore",
+      "city": "Banglore",
+      "state": "Karanatka",
+      "postalCode": "4511",
+      "quantity": "5",
+      "productName": "Fruit Yogurt",
+      "deliveryDate": "2025-09-26T03:48:23.045Z"
+    },
+    {
+      "id": "e7df",
+      "firstName": "vandna",
+      "lastName": "rani",
+      "email": "pushpa@gmail.com",
+      "contact": "01122334455",
+      "address": "Gajanand Temple,Banglore",
+      "city": "Banglore",
+      "state": "Karanatka",
+      "postalCode": "4511",
+      "quantity": 1,
+      "productName": "Salted Butter",
+      "deliveryDate": "2025-10-06T14:51:27.853Z"
+    },
+    {
+      "id": "9f54",
+      "firstName": "vandna",
+      "lastName": "rani",
+      "email": "pushpa@gmail.com",
+      "contact": "01122334455",
+      "address": "Gajanand Temple,Banglore",
+      "city": "Banglore",
+      "state": "Karanatka",
+      "postalCode": "4511",
+      "quantity": 1,
+      "productName": "Salted Butter",
+      "deliveryDate": "2025-10-06T14:51:31.848Z",
+      "status": "confirmed"
+    }
+  ],
+  "customers": [
+    {
+      "id": "1",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "123456",
+      "carts": [
+        {
+          "id": 101,
+          "productName": "Milk",
+          "price": 40,
+          "image": "milk.png"
+        },
+        {
+          "id": 102,
+          "productName": "Curd",
+          "price": 30,
+          "image": "curd.png"
+        }
+      ]
+    },
+    {
+      "id": "074c",
+      "name": "vandna",
+      "email": "vandna@gmail.com",
+      "password": "1234",
+      "cart": [
+        {
+          "id": "4",
+          "category": "butter",
+          "productName": "Salted Butter",
+          "description": "100gm packet",
+          "price": "50",
+          "image": "butter.jpg",
+          "nutritionalValue": "rich in sodium and calcium. good for joints"
+        },
+        {
+          "id": "2",
+          "category": "milk",
+          "productName": "Milk Bottles",
+          "description": "3 x 500ml bottle pack",
+          "price": "110",
+          "image": "milk_bottles.jpg",
+          "nutritionalValue": "rich in calcium. good for bones"
+        }
+      ]
+    },
+    {
+      "id": "5980",
+      "name": "pushpa",
+      "email": "pushpa@gmail.com",
+      "password": "1234",
+      "cart": [
+        {
+          "id": "4",
+          "category": "butter",
+          "productName": "Salted Butter",
+          "description": "100gm packet",
+          "price": "50",
+          "image": "butter.jpg",
+          "nutritionalValue": "rich in sodium and calcium. good for joints"
+        }
+      ]
+    }
+  ]
+}
