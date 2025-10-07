@@ -310,6 +310,39 @@
           "nutritionalValue": "rich in sodium and calcium. good for joints"
         }
       ]
+    },
+    {
+      "id": "b824",
+      "name": "deepak",
+      "email": "deepka@gmail.com",
+      "password": "1234",
+      "cart": []
+    },
+    {
+      "id": "df65",
+      "name": "deepak",
+      "email": "deepak@gmail.com",
+      "password": "1234",
+      "cart": [
+        {
+          "id": "3",
+          "category": "milk",
+          "productName": "Milk Tetra Pack",
+          "description": "1 litre bottle pack",
+          "price": "100",
+          "image": "milk-tetra.jpg",
+          "nutritionalValue": "rich in calcium. good for bones"
+        },
+        {
+          "id": "4",
+          "category": "butter",
+          "productName": "Salted Butter",
+          "description": "100gm packet",
+          "price": "50",
+          "image": "butter.jpg",
+          "nutritionalValue": "rich in sodium and calcium. good for joints"
+        }
+      ]
     }
   ]
 }
